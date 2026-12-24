@@ -1,0 +1,5 @@
+"Model","Train_acc","Test_acc"
+"Large tree",100,99.01
+"Pre-pruned tree",95.85,95.05
+"1-SE pruned tree",98.76,99.01
+"Random forest",100,98.02
