@@ -1,4 +1,4 @@
-## 存檔用程式（不是簡報內容，是為了 README 的圖和表格另外寫的）
+## 存檔用程式
 ## 請先在同一個 R 視窗依序跑完 01 和 02，再執行這一支
 dir.create("results", showWarnings = FALSE)
 cols <- c("#0072B2", "#D55E00", "#009E73")
